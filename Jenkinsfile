@@ -3,7 +3,7 @@ pipeline{
 	stages {
 		stage('git-checkout'){
 			steps {
-				git branch: 'main', url: 'https://github.com/vikasmb14/Test-Manoj.git'
+				 branch: 'main', url: 'https://github.com/vikasmb14/Test-Manoj.git'
 			}
 		}
 		stage('mvn compile'){
