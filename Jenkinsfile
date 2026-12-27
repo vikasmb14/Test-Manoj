@@ -1,9 +1,12 @@
 pipeline{
 	agent any
+	tools{
+		maven 'maven'
+	}
 	stages {
 		stage('git-checkout'){
 			steps {
-				 git branch: 'main', url: 'https://github.com/vikasmb14/Test-Manoj.git'
+				git branch: 'main', url: 'https://github.com/vikasmb14/Test-Manoj.git'
 			}
 		}
 		stage('mvn compile'){
@@ -12,7 +15,7 @@ pipeline{
 			}
 		}
 		stage('build or package'){
-			steps{
+			steps {
 				sh 'mvn package'
 			}
 		}
