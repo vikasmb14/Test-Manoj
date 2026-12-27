@@ -1,6 +1,7 @@
 pipeline{
 	agent any
 	tools{
+		jdk 'java11'
 		maven 'maven'
 	}
 	stages {
