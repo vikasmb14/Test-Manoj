@@ -8,12 +8,12 @@ pipeline{
 		}
 		stage('mvn compile'){
 			steps{
-				sh 'mvn compile'
+				sh "mvn compile"
 			}
 		}
 		stage('build or package'){
 			steps {
-				sh 'mvn package'
+				sh "mvn package"
 			}
 		}
 	}
